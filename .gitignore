@@ -1,0 +1,73 @@
+# ---- Absolute no-commit zones (contain sensitive data / derived outputs) ----
+/input_data/
+/intermediary_data/
+/output_tables/
+/output_figures/
+
+# If you ever create these common workflow/derivative folders, ignore them too
+/work/
+/derivatives/
+/mriqc/
+/nipype/
+
+# ---- Data file types (block anywhere, even if created at repo root) ----
+# R artifacts
+*.rds
+*.Rds
+*.rda
+*.RData
+
+# Tabular exports
+*.csv
+*.tsv
+*.xlsx
+*.xls
+
+# Stats packages
+*.sav
+*.dta
+*.sas7bdat
+
+# Neuro / EEG / imaging
+*.nii
+*.nii.gz
+*.bval
+*.bvec
+*.edf
+*.set
+*.fif
+*.mat
+
+# Generic structured data (often exports)
+*.json
+*.parquet
+*.feather
+
+# Logs
+*.log
+
+# ---- R / RStudio / OS noise ----
+.Rhistory
+.RDataTmp
+.Rproj.user/
+*.Rproj.user
+
+.DS_Store
+Thumbs.db
+
+# ---- Local config / secrets (if you use them) ----
+.Renviron
+.env
+*.key
+*.pem
+
+# ---- Allowlist exceptions (things you DO want tracked) ----
+# Keep your documentation
+!README_pipeline.md
+!README_pipeline.html
+!DATA_DICTIONARY_artifacts.md
+!DATA_DICTIONARY_artifacts.html
+
+# Keep code
+!*.R
+!*.Rproj
